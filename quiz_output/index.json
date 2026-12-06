@@ -3,7 +3,7 @@
     "highschool/novel": {
       "level": "高校入試レベル",
       "genre": "小説",
-      "total_count": 3329,
+      "total_count": 3369,
       "packs": [
         {
           "pack_name": "pack_001.json",
@@ -131,7 +131,11 @@
         },
         {
           "pack_name": "pack_032.json",
-          "count": 79
+          "count": 100
+        },
+        {
+          "pack_name": "pack_033.json",
+          "count": 19
         }
       ],
       "choice_packs": [
@@ -261,7 +265,11 @@
         },
         {
           "pack_name": "pack_032.json",
-          "count": 79
+          "count": 100
+        },
+        {
+          "pack_name": "pack_033.json",
+          "count": 19
         }
       ],
       "essay_packs": [
@@ -278,7 +286,7 @@
     "highschool/essay": {
       "level": "高校入試レベル",
       "genre": "評論",
-      "total_count": 3114,
+      "total_count": 3154,
       "packs": [
         {
           "pack_name": "pack_001.json",
@@ -398,7 +406,7 @@
         },
         {
           "pack_name": "pack_030.json",
-          "count": 34
+          "count": 74
         }
       ],
       "choice_packs": [
@@ -520,7 +528,7 @@
         },
         {
           "pack_name": "pack_030.json",
-          "count": 34
+          "count": 74
         }
       ],
       "essay_packs": [
@@ -537,7 +545,7 @@
     "common_test/novel": {
       "level": "共通テストレベル",
       "genre": "小説",
-      "total_count": 2813,
+      "total_count": 2853,
       "packs": [
         {
           "pack_name": "pack_001.json",
@@ -645,7 +653,7 @@
         },
         {
           "pack_name": "pack_027.json",
-          "count": 33
+          "count": 73
         }
       ],
       "choice_packs": [
@@ -755,7 +763,7 @@
         },
         {
           "pack_name": "pack_027.json",
-          "count": 33
+          "count": 73
         }
       ],
       "essay_packs": [
@@ -772,7 +780,7 @@
     "common_test/essay": {
       "level": "共通テストレベル",
       "genre": "評論",
-      "total_count": 2751,
+      "total_count": 2791,
       "packs": [
         {
           "pack_name": "pack_001.json",
@@ -876,7 +884,11 @@
         },
         {
           "pack_name": "pack_026.json",
-          "count": 71
+          "count": 100
+        },
+        {
+          "pack_name": "pack_027.json",
+          "count": 11
         }
       ],
       "choice_packs": [
@@ -982,7 +994,11 @@
         },
         {
           "pack_name": "pack_026.json",
-          "count": 71
+          "count": 100
+        },
+        {
+          "pack_name": "pack_027.json",
+          "count": 11
         }
       ],
       "essay_packs": [
@@ -999,7 +1015,7 @@
     "difficult_univ/novel": {
       "level": "難関大学レベル",
       "genre": "小説",
-      "total_count": 2693,
+      "total_count": 2713,
       "packs": [
         {
           "pack_name": "pack_001.json",
@@ -1103,7 +1119,7 @@
         },
         {
           "pack_name": "pack_026.json",
-          "count": 13
+          "count": 33
         }
       ],
       "choice_packs": [
@@ -1209,7 +1225,7 @@
         },
         {
           "pack_name": "pack_026.json",
-          "count": 13
+          "count": 33
         }
       ],
       "essay_packs": [
@@ -1226,7 +1242,7 @@
     "difficult_univ/essay": {
       "level": "難関大学レベル",
       "genre": "評論",
-      "total_count": 2517,
+      "total_count": 2537,
       "packs": [
         {
           "pack_name": "pack_001.json",
@@ -1322,7 +1338,7 @@
         },
         {
           "pack_name": "pack_024.json",
-          "count": 56
+          "count": 76
         }
       ],
       "choice_packs": [
@@ -1420,7 +1436,7 @@
         },
         {
           "pack_name": "pack_024.json",
-          "count": 56
+          "count": 76
         }
       ],
       "essay_packs": [
